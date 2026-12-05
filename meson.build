@@ -1,6 +1,6 @@
 project(
     'elementary-default-settings',
-    version: '8.1.1',
+    version: '27.0',
     meson_version: '>= 1.3.0'
 )
 

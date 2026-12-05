@@ -1,4 +1,4 @@
-# This is for org.gnome.Epiphany and io.elementary.capnet-assist.
+# This is for org.gnome.Epiphany and com.oculusdesktop.capnet-assist.
 # Flatpak won't install the GL runtime alongside these apps because they're published
 # in different repositories (see https://github.com/flatpak/flatpak/issues/3094 for details).
 # So explicitly install here.

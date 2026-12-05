@@ -1,22 +1,22 @@
-[Flatpak Preinstall io.elementary.calculator]
+[Flatpak Preinstall com.oculusdesktop.calculator]
 Branch=stable
 
-[Flatpak Preinstall io.elementary.camera]
+[Flatpak Preinstall com.oculusdesktop.camera]
 Branch=stable
 
-[Flatpak Preinstall io.elementary.capnet-assist]
+[Flatpak Preinstall com.oculusdesktop.capnet-assist]
 Branch=stable
 
-[Flatpak Preinstall io.elementary.maps]
+[Flatpak Preinstall com.oculusdesktop.maps]
 Branch=stable
 
-[Flatpak Preinstall io.elementary.music]
+[Flatpak Preinstall com.oculusdesktop.music]
 Branch=stable
 
-[Flatpak Preinstall io.elementary.screenshot]
+[Flatpak Preinstall com.oculusdesktop.screenshot]
 Branch=stable
 
-[Flatpak Preinstall io.elementary.videos]
+[Flatpak Preinstall com.oculusdesktop.videos]
 Branch=stable
 
 [Flatpak Preinstall org.gnome.Epiphany]
