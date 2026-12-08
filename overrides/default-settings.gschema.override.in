@@ -112,7 +112,6 @@ night-light-temperature=4500
 donation-reminder-enabled=false
 
 [org.gnome.settings-daemon.plugins.media-keys:Pantheon]
-terminal=['<Super>t']
 # see https://github.com/elementary/switchboard-plug-keyboard/issues/376#issuecomment-899068830
 email=['XF86Mail']
 email-static=[]  
