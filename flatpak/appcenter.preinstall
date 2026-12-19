@@ -1,3 +1,6 @@
+[Flatpak Preinstall com.oculusdesktop.archives]
+Branch=stable
+
 [Flatpak Preinstall com.oculusdesktop.calculator]
 Branch=stable
 
@@ -23,9 +26,6 @@ Branch=stable
 Branch=stable
 
 [Flatpak Preinstall org.gnome.Papers]
-Branch=stable
-
-[Flatpak Preinstall org.gnome.FileRoller]
 Branch=stable
 
 [Flatpak Preinstall org.gnome.font-viewer]
