@@ -28,5 +28,5 @@ Branch=stable
 [Flatpak Preinstall org.gnome.Papers]
 Branch=stable
 
-[Flatpak Preinstall org.gnome.font-viewer]
+[Flatpak Preinstall com.oculusdesktop.fonts]
 Branch=stable
