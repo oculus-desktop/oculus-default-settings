@@ -61,5 +61,8 @@ subdir('gtk')
 # Network settings
 subdir('network')
 
+# Session environment
+subdir('environment.d')
+
 # Flatpak preinstall files
 subdir('flatpak')
