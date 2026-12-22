@@ -1,3 +1,8 @@
+[io.elementary.settings-daemon.applications:Pantheon]
+# Dictation (Myna): one press starts, the next stops and types the text. Does nothing until dictation is turned on
+# (the myna user service is disabled by default), and the Dictation settings page replaces this entry.
+application-shortcuts=[(1, 'myna-desktop --toggle', @a{sv} {}, ['<Super>v'])]
+
 [org.freedesktop.ibus.general.hotkey:Pantheon]
 triggers=['<Control>space']
 
