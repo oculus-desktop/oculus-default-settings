@@ -22,7 +22,7 @@ Branch=stable
 [Flatpak Preinstall com.oculusdesktop.videos]
 Branch=stable
 
-[Flatpak Preinstall org.gnome.Epiphany]
+[Flatpak Preinstall com.oculusdesktop.web]
 Branch=stable
 
 [Flatpak Preinstall org.gnome.Papers]
