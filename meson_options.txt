@@ -10,12 +10,12 @@ option('appcenter-flatpak',
 
 option('default-wallpaper',
        type: 'string',
-       value: '/usr/share/backgrounds/elementaryos-default',
+       value: '/usr/share/backgrounds/oculus-watson-day.jpg',
        description: 'Path to default wallpaper to use in Pantheon.')
 
 option('default-wallpaper-dark',
        type: 'string',
-       value: '',
+       value: '/usr/share/backgrounds/oculus-watson-night.jpg',
        description: 'Path to dark wallpaper to use in Pantheon.')
 
 option('default-gsettings-overrides',
