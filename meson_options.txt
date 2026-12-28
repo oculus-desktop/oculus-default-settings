@@ -3,11 +3,6 @@ option('apparmor-profiles',
        value: true,
        description: 'Install AppArmor profiles for bwrap etc')
 
-option('appcenter-flatpak',
-       type: 'boolean',
-       value: true,
-       description: 'Install configuration files for the AppCenter flatpak remote')
-
 option('default-wallpaper',
        type: 'string',
        value: '/usr/share/backgrounds/oculus-watson-day.jpg',
@@ -27,8 +22,3 @@ option('geoclue',
        type: 'boolean',
        value: true,
        description: 'Install configuration files for GeoClue')
-
-option('systemdsystemunitdir',
-       type: 'string',
-       value: '',
-       description: 'Custom directory for systemd system units, or \'no\' to disable')

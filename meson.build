@@ -20,22 +20,10 @@ install_data(
     install_dir: sysconfdir / 'sudoers.d'
 )
 
-# CUPS Printing testpage
-install_data(
-    'cups/default-testpage.pdf',
-    install_dir: datadir / 'cups' / 'data'
-)
-
 # So SessionInstaller can have an Icon
 install_data(
     'sessioninstaller/sessioninstaller.desktop',
     install_dir: datadir / 'applications'
-)
-
-# xdg-desktop-portal configuration
-install_data(
-    'xdg-desktop-portal/pantheon-portals.conf',
-    install_dir: datadir / 'xdg-desktop-portal'
 )
 
 # AppArmor profiles for bwrap etc
@@ -63,6 +51,3 @@ subdir('network')
 
 # Session environment
 subdir('environment.d')
-
-# Flatpak preinstall files
-subdir('flatpak')

@@ -1,7 +1,0 @@
-# This is for org.gnome.Epiphany and com.oculusdesktop.capnet-assist.
-# Flatpak won't install the GL runtime alongside these apps because they're published
-# in different repositories (see https://github.com/flatpak/flatpak/issues/3094 for details).
-# So explicitly install here.
-[Flatpak Preinstall org.freedesktop.Platform.GL.default]
-Branch=26.08
-IsRuntime=true
