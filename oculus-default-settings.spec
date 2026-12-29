@@ -41,17 +41,19 @@ and is now maintained by Oculus Desktop.
 
 %files
 %license LICENSE
-%config(noreplace) %{_sysconfdir}/NetworkManager/
-%config(noreplace) %{_sysconfdir}/geoclue/
-%config(noreplace) %{_sysconfdir}/gtk-4.0/
-%config(noreplace) %{_sysconfdir}/netplan/
+# Only our own files: the directories belong to other packages (sudo's /etc/sudoers.d has other permissions, and
+# claiming it here stops the two installing together)
+%config(noreplace) %{_sysconfdir}/NetworkManager/conf.d/10-globally-managed-devices.conf
+%config(noreplace) %{_sysconfdir}/geoclue/conf.d/99-beacondb.conf
+%config(noreplace) %{_sysconfdir}/gtk-4.0/settings.ini
+%config(noreplace) %{_sysconfdir}/netplan/01-network-manager-all.yml
 %config(noreplace) %{_sysconfdir}/skel/.inputrc
-%config(noreplace) %{_sysconfdir}/sudoers.d/
-%{_prefix}/lib/environment.d/
-%{_datadir}/accountsservice/
-%{_datadir}/apparmor/
+%config(noreplace) %{_sysconfdir}/sudoers.d/pwfeedback
+%{_prefix}/lib/environment.d/50-oculus-gtk-portal.conf
+%{_datadir}/accountsservice/interfaces/io.elementary.pantheon.AccountsService.xml
+%{_datadir}/apparmor/extra-profiles/bwrap-userns-restrict-patched
 %{_datadir}/applications/sessioninstaller.desktop
-%{_datadir}/dbus-1/interfaces/
+%{_datadir}/dbus-1/interfaces/io.elementary.pantheon.AccountsService.xml
 %{_datadir}/glib-2.0/schemas/default-settings.gschema.override
 %{_datadir}/polkit-1/actions/io.elementary.pantheon.AccountsService.policy
 
